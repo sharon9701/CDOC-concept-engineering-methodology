@@ -1,0 +1,4 @@
+interface:
+  display_name: "CDOC 概念工程"
+  short_description: "把市场机会、用户场景与痛点转成可验证的产品概念组合"
+  default_prompt: "使用 $cdoc-concept-engineering-methodology，先确认产品来源、定位和研究边界，再按 CDOC 阶段生成、验证和筛选产品概念。"
